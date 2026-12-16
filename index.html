@@ -43,7 +43,9 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 /* references */
 .refs h2{font-size:clamp(22px,2.2vw,28px);font-weight:600;margin-bottom:6px}
 .refs p{color:var(--soft);margin:0 0 16px}
-.refs img{width:100%}
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,30px) clamp(14px,2vw,26px);align-items:center;justify-items:center;max-width:620px;padding-top:6px}
+.logos img{max-width:100%;height:auto}
+@media(max-width:480px){.logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* projects */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
 .chips button{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Outfit,sans-serif;cursor:pointer}
@@ -155,7 +157,24 @@ html.locked #gate{display:grid;min-height:100vh;min-height:100dvh;place-items:ce
   <div class="refs" id="references">
     <h2>Quelques références</h2>
     <p>Institutions culturelles, maisons de luxe, organismes publics et parapublics, acteurs de la formation.</p>
-    <img src="img/references.png" alt="Logos : Opéra national de Paris, Article 1, Van Cleef & Arpels, Uptale, Académie diplomatique et consulaire, Action Logement Formation, Porte Mire, Adesias, Auticiel, Hotspot, Digital Cocoon, L'apes, Louis Vuitton, Campus des métiers et des qualifications, PrépaUp">
+    <div class="logos">
+      <img src="img/logos/opera.png" alt="Opéra national de Paris" width="96" height="48">
+      <img src="img/logos/van-cleef.png" alt="Van Cleef &amp; Arpels" width="132" height="16">
+      <img src="img/logos/louis-vuitton.png" alt="Louis Vuitton" width="50" height="60">
+      <img src="img/logos/ecole-arts-joailliers.png" alt="L’École des Arts Joailliers" width="36" height="60">
+      <img src="img/logos/academie-diplomatique.png" alt="Académie diplomatique et consulaire" width="107" height="43">
+      <img src="img/logos/action-logement.png" alt="Action Logement Formation" width="132" height="34">
+      <img src="img/logos/article1.png" alt="Article 1" width="125" height="37">
+      <img src="img/logos/campus-metiers.png" alt="Campus des métiers et des qualifications Santé, social et bien-être Guyane" width="106" height="44">
+      <img src="img/logos/lapes.png" alt="L’apes" width="116" height="40">
+      <img src="img/logos/uptale.png" alt="Uptale" width="120" height="38">
+      <img src="img/logos/digital-cocoon.png" alt="Digital Cocoon" width="103" height="45">
+      <img src="img/logos/adesias.png" alt="Adesias" width="132" height="35">
+      <img src="img/logos/auticiel.png" alt="Auticiel Formations" width="132" height="29">
+      <img src="img/logos/portemire.png" alt="Portemire" width="89" height="51">
+      <img src="img/logos/hotspot.png" alt="Hotspot" width="132" height="33">
+      <img src="img/logos/prepaup.png" alt="PrépaUp" width="85" height="54">
+    </div>
   </div>
 </div></header>
 
